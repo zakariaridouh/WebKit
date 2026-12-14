@@ -1686,24 +1686,6 @@ bool WKPreferencesGetRequestVideoFrameCallbackEnabled(WKPreferencesRef preferenc
 
 // The following are all deprecated and do nothing. They should be removed when possible.
 
-void WKPreferencesSetCSSOMViewScrollingAPIEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetCSSOMViewScrollingAPIEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetHyperlinkAuditingEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetHyperlinkAuditingEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
 void WKPreferencesSetDNSPrefetchingEnabled(WKPreferencesRef, bool)
 {
 }
@@ -1830,24 +1812,6 @@ bool WKPreferencesGetAllowCrossOriginSubresourcesToAskForCredentials(WKPreferenc
     return false;
 }
 
-void WKPreferencesSetPaintTimingEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetPaintTimingEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetRequestAnimationFrameEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetRequestAnimationFrameEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
 void WKPreferencesSetAVFoundationNSURLSessionEnabled(WKPreferencesRef, bool)
 {
 }
@@ -1929,69 +1893,6 @@ bool WKPreferencesGetHixie76WebSocketProtocolEnabled(WKPreferencesRef)
     return false;
 }
 
-void WKPreferencesSetFetchAPIEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetFetchAPIEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetFetchAPIKeepAliveEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetFetchAPIKeepAliveEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetIntersectionObserverEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetIntersectionObserverEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetIsSecureContextAttributeEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetIsSecureContextAttributeEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetUserTimingEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetUserTimingEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetResourceTimingEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetResourceTimingEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetCrossOriginResourcePolicyEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetCrossOriginResourcePolicyEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
 void WKPreferencesSetSubpixelCSSOMElementMetricsEnabled(WKPreferencesRef, bool)
 {
 }
@@ -1999,15 +1900,6 @@ void WKPreferencesSetSubpixelCSSOMElementMetricsEnabled(WKPreferencesRef, bool)
 bool WKPreferencesGetSubpixelCSSOMElementMetricsEnabled(WKPreferencesRef)
 {
     return false;
-}
-
-void WKPreferencesSetHighlightAPIEnabled(WKPreferencesRef preferencesRef, bool enabled)
-{
-}
-
-bool WKPreferencesGetHighlightAPIEnabled(WKPreferencesRef preferencesRef)
-{
-    return true;
 }
 
 void WKPreferencesSetWebSQLDisabled(WKPreferencesRef, bool)
@@ -2069,33 +1961,6 @@ void WKPreferencesSetSyntheticEditingCommandsEnabled(WKPreferencesRef, bool)
 }
 
 bool WKPreferencesGetSyntheticEditingCommandsEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetReferrerPolicyAttributeEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetReferrerPolicyAttributeEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetServerTimingEnabled(WKPreferencesRef, bool)
-{
-}
-
-bool WKPreferencesGetServerTimingEnabled(WKPreferencesRef)
-{
-    return true;
-}
-
-void WKPreferencesSetMediaStreamEnabled(WKPreferencesRef preferencesRef, bool enabled)
-{
-}
-
-bool WKPreferencesGetMediaStreamEnabled(WKPreferencesRef preferencesRef)
 {
     return true;
 }
